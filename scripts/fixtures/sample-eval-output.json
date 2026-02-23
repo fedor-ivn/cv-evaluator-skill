@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "evaluation_mode": "intrinsic",
+    "inferred_level": "Senior",
+    "inferred_level_confidence": "High",
+    "inferred_primary_role_type": "SWE",
+    "word_count_approximate": 520,
+    "page_count_approximate": 2
+  },
+  "gates": {
+    "g1_minimum_content": "Pass",
+    "gate_failure_reason": null
+  },
+  "dimensions": {
+    "d1_impact_achievement": {
+      "score": 3.0,
+      "score_confidence": "High",
+      "confidence_reason": "Clear achievement patterns visible",
+      "weight": 0.25,
+      "achievement_bullet_rate": "65%",
+      "responsibility_bullet_count": 4,
+      "key_strengths": ["Strong quantified outcomes", "Clear impact statements"],
+      "key_weaknesses": ["Some responsibility-only bullets remain"],
+      "bullet_analysis": [],
+      "top_rewrite_suggestions": [
+        {
+          "original": "Managed a team of engineers",
+          "rewritten": "Led 5-person team delivering payment system, reducing checkout errors by 40%",
+          "xyzs_before": 1,
+          "xyzs_after": 4,
+          "pattern_applied": "responsibility-to-achievement",
+          "data_needed": "Team size, project name, measurable outcome"
+        }
+      ]
+    },
+    "d2_quantification": {
+      "score": 2.5,
+      "score_confidence": "Medium",
+      "confidence_reason": "Mixed quantification across bullets",
+      "weight": 0.20,
+      "quantification_rate": "45%",
+      "key_strengths": ["Revenue metrics included"],
+      "key_weaknesses": ["Missing scale indicators", "No percentages on efficiency gains"],
+      "bullet_analysis": [],
+      "top_rewrite_suggestions": []
+    },
+    "d3_clarity_conciseness": {
+      "score": 3.5,
+      "score_confidence": "High",
+      "confidence_reason": "Clear writing style throughout",
+      "weight": 0.15,
+      "flagged_patterns": [],
+      "weak_verbs_found": ["helped", "assisted"],
+      "buzzwords_found": ["synergy"],
+      "key_strengths": ["Concise bullet points", "Active voice used"],
+      "key_weaknesses": ["Minor weak verb usage"]
+    },
+    "d4_structure_formatting": {
+      "score": 3.5,
+      "score_confidence": "High",
+      "confidence_reason": "Standard format well-executed",
+      "weight": 0.15,
+      "sections_present": ["Contact", "Experience", "Education", "Skills"],
+      "sections_missing": [],
+      "formatting_issues": [],
+      "hierarchy_issues": [],
+      "length_flag": null
+    },
+    "d5_career_progression": {
+      "score": 3.0,
+      "score_confidence": "Medium",
+      "confidence_reason": "Clear upward trajectory visible",
+      "weight": 0.10,
+      "progression_signals": ["Promoted from Mid to Senior", "Increased scope over time"],
+      "stagnation_flags": [],
+      "gap_flags": [],
+      "recency_weighting_ok": true
+    },
+    "d6_technical_signal": {
+      "score": 3.0,
+      "score_confidence": "Medium",
+      "confidence_reason": "Good depth but some over-listing",
+      "weight": 0.10,
+      "skills_list_size": 18,
+      "over_listing_flag": false,
+      "categorized_flag": true,
+      "depth_signal_assessment": "Strong depth in core stack, appropriate breadth",
+      "skill_bullet_inconsistencies": []
+    },
+    "d7_spelling_grammar": {
+      "score": 4.0,
+      "score_confidence": "High",
+      "confidence_reason": "No errors detected",
+      "weight": 0.05,
+      "error_count_approximate": 0,
+      "errors_found": [],
+      "tense_consistency": "Consistent",
+      "professionalism_flags": []
+    }
+  },
+  "composite": {
+    "raw_weighted_score": 3.15,
+    "normalized_score": 72,
+    "label": "Strong"
+  },
+  "flags": {
+    "hard_flags": [],
+    "soft_flags": ["Consider adding projects section"],
+    "bias_guardrail_notes": ["Level inference based on title progression and scope signals"]
+  },
+  "priority_improvements": [
+    {
+      "rank": 1,
+      "dimension": "D2",
+      "issue": "Low quantification rate",
+      "suggestion": "Add metrics to remaining 55% of bullets",
+      "example_before": "Improved system performance",
+      "example_after": "Improved API response time by 60%, reducing p99 latency from 500ms to 200ms"
+    },
+    {
+      "rank": 2,
+      "dimension": "D1",
+      "issue": "Responsibility-only bullets",
+      "suggestion": "Convert 4 responsibility bullets to achievement format",
+      "example_before": null,
+      "example_after": null
+    }
+  ],
+  "summary_narrative": "This is a strong Senior SWE resume with clear career progression and good impact demonstration. The main opportunity is improving quantification rate from 45% to 70%+ by adding specific metrics. Writing quality and structure are solid."
+}
